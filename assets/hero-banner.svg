@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">JurisAtlas — Official Laws &amp; Court Decisions Inside Your AI Assistant</title>
+  <desc id="hero-desc">Institutional header for JurisAtlas, a free, open-source, read-only bridge connecting desktop AI assistants to official national legislation registries and multi-tier court databases across 43 jurisdictions.</desc>
+  <defs>
+    <linearGradient id="navyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192E"/>
+      <stop offset="55%" stop-color="#122746"/>
+      <stop offset="100%" stop-color="#19355C"/>
+    </linearGradient>
+    <linearGradient id="brassAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4A955"/>
+      <stop offset="100%" stop-color="#E8C983"/>
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer container (crisp in both GitHub Light and Dark themes) -->
+  <rect x="2" y="2" width="1196" height="306" rx="16" fill="url(#navyBg)" stroke="#2A466D" stroke-width="2"/>
+
+  <!-- Subtle architectural meridian background lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" fill="none" stroke-width="1">
+    <circle cx="132" cy="155" r="118"/>
+    <circle cx="132" cy="155" r="84"/>
+    <ellipse cx="132" cy="155" rx="46" ry="118"/>
+    <line x1="14" y1="155" x2="250" y2="155"/>
+    <line x1="132" y1="37" x2="132" y2="273"/>
+  </g>
+
+  <!-- Minimal institutional crest: Atlas Meridian + Balance Scales -->
+  <g transform="translate(52, 74)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="#0D203B" stroke="#D4A955" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- Globe rings -->
+    <circle cx="64" cy="64" r="42" fill="none" stroke="#93B2D7" stroke-opacity="0.35" stroke-width="1.25"/>
+    <ellipse cx="64" cy="64" rx="20" ry="42" fill="none" stroke="#93B2D7" stroke-opacity="0.35" stroke-width="1.25"/>
+    <line x1="22" y1="64" x2="106" y2="64" stroke="#93B2D7" stroke-opacity="0.35" stroke-width="1.25"/>
+    <!-- Pillar & Scales -->
+    <line x1="64" y1="31" x2="64" y2="92" stroke="url(#brassAccent)" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="46" y1="92" x2="82" y2="92" stroke="url(#brassAccent)" stroke-width="3" stroke-linecap="round"/>
+    <line x1="36" y1="45" x2="92" y2="45" stroke="url(#brassAccent)" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="64" cy="31" r="3.5" fill="#E8C983"/>
+    <!-- Left scale pan -->
+    <line x1="39" y1="45" x2="31" y2="68" stroke="#E8C983" stroke-width="1.5"/>
+    <line x1="39" y1="45" x2="47" y2="68" stroke="#E8C983" stroke-width="1.5"/>
+    <path d="M 28 68 Q 39 78 50 68 Z" fill="#D4A955" fill-opacity="0.9"/>
+    <!-- Right scale pan -->
+    <line x1="89" y1="45" x2="81" y2="68" stroke="#E8C983" stroke-width="1.5"/>
+    <line x1="89" y1="45" x2="97" y2="68" stroke="#E8C983" stroke-width="1.5"/>
+    <path d="M 78 68 Q 89 78 100 68 Z" fill="#D4A955" fill-opacity="0.9"/>
+  </g>
+
+  <!-- Primary Editorial Copy -->
+  <g transform="translate(214, 52)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="318" height="26" rx="13" fill="#D4A955" fill-opacity="0.16" stroke="#D4A955" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="16" y="17" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#F0D598">OPEN-SOURCE LEGAL RESEARCH  ·  43 JURISDICTIONS</text>
+
+    <!-- Main Wordmark -->
+    <text x="0" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">JurisAtlas</text>
+
+    <!-- Plain-English Headline -->
+    <text x="0" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" fill="#E6EEF8">Official Laws &amp; Court Decisions Inside Your AI Assistant</text>
+
+    <!-- Concise Subline -->
+    <text x="0" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B6C7DD">Look up enacted statutes, search first-instance to supreme courts, and verify citations</text>
+    <text x="0" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B6C7DD">directly against official government portals — free, read-only, and with zero coding required.</text>
+
+    <!-- Accent hairline -->
+    <rect x="0" y="198" width="96" height="3" rx="1.5" fill="url(#brassAccent)"/>
+  </g>
+
+  <!-- Right-side Institutional Assurance Cards -->
+  <g transform="translate(888, 46)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="268" height="64" rx="10" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="26" cy="32" r="10" fill="#1F8A5B" fill-opacity="0.25" stroke="#4ADE80" stroke-width="1.5"/>
+    <path d="M 21.5 32 L 24.8 35.3 L 31 28.8" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="28" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Read-Only Official Sources</text>
+    <text x="48" y="47" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#B6C7DD">Direct court &amp; legislation portals</text>
+
+    <!-- Card 2 -->
+    <rect x="0" y="76" width="268" height="64" rx="10" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="26" cy="108" r="10" fill="#D4A955" fill-opacity="0.22" stroke="#E8C983" stroke-width="1.5"/>
+    <path d="M 21.5 108 L 24.8 111.3 L 31 104.8" fill="none" stroke="#F5DFAB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Never Touches Personal Files</text>
+    <text x="48" y="123" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#B6C7DD">Zero telemetry · Zero API keys</text>
+
+    <!-- Card 3 -->
+    <rect x="0" y="152" width="268" height="64" rx="10" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="26" cy="184" r="10" fill="#3B82F6" fill-opacity="0.22" stroke="#93C5FD" stroke-width="1.5"/>
+    <path d="M 21.5 184 L 24.8 187.3 L 31 180.8" fill="none" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">2-Minute Setup · 1-Click Remove</text>
+    <text x="48" y="199" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#B6C7DD">Claude Desktop, Cursor, VS Code &amp; more</text>
+  </g>
+</svg>

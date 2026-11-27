@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="demo-title demo-desc">
+  <title id="demo-title">JurisAtlas in Action — Verified Legal Citation Inside Claude Desktop</title>
+  <desc id="demo-desc">Visual mockup showing a lawyer asking Claude Desktop to verify UK Supreme Court citation [2024] UKSC 12 and receiving a verified official record with court hierarchy details and a direct link to The National Archives.</desc>
+
+  <!-- Outer Canvas (always crisp in GitHub Light & Dark modes) -->
+  <rect x="2" y="2" width="1196" height="536" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Desktop App Title Bar -->
+  <path d="M 2 18 Q 2 2 18 2 L 1182 2 Q 1198 2 1198 18 L 1198 54 L 2 54 Z" fill="#0F223D"/>
+  <circle cx="28" cy="28" r="6" fill="#E57373"/>
+  <circle cx="48" cy="28" r="6" fill="#F5C26B"/>
+  <circle cx="68" cy="28" r="6" fill="#6BCB77"/>
+  <text x="96" y="33" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F1F5F9">Claude Desktop — Legal Research Workspace</text>
+
+  <!-- Connected Status Pill -->
+  <rect x="876" y="13" width="298" height="30" rx="15" fill="#133154" stroke="#2D5584" stroke-width="1"/>
+  <circle cx="894" cy="28" r="4.5" fill="#4ADE80"/>
+  <text x="907" y="32.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#DCFCE7">JurisAtlas Connected · Read-Only · 43 Regions</text>
+
+  <!-- Step 1: Lawyer Question Bubble (Right-aligned) -->
+  <g transform="translate(320, 76)">
+    <text x="836" y="14" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">LAWYER / LEGAL RESEARCHER</text>
+    <rect x="0" y="22" width="836" height="74" rx="14" fill="#EBF2FA" stroke="#C6D7EC" stroke-width="1.2"/>
+    <text x="22" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#0F223D">“Verify the UK Supreme Court citation [2024] UKSC 12 against the official registry,</text>
+    <text x="22" y="75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#0F223D">confirm the court tier, summarize the holding, and give me the direct official source link.”</text>
+  </g>
+
+  <!-- Step 2: Transparent Read-Only Lookup Indicator -->
+  <g transform="translate(44, 190)">
+    <rect x="0" y="0" width="602" height="34" rx="17" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
+    <circle cx="20" cy="17" r="7" fill="#157347"/>
+    <path d="M 16.5 17 L 19 19.5 L 23.8 14.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="36" y="21.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D">Checked official portal: caselaw.nationalarchives.gov.uk  ·  Read-only citation lookup</text>
+  </g>
+
+  <!-- Step 3: Verified AI Assistant Answer Card -->
+  <g transform="translate(44, 240)">
+    <text x="0" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">AI ASSISTANT (GROUNDED VIA JURISATLAS)</text>
+
+    <!-- White Response Card with Forest Left Accent -->
+    <rect x="0" y="12" width="1112" height="260" rx="14" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="1.5"/>
+    <rect x="0" y="12" width="7" height="260" rx="3.5" fill="#157347"/>
+
+    <!-- Top Badges Row -->
+    <g transform="translate(26, 30)">
+      <rect x="0" y="0" width="214" height="28" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+      <text x="12" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#14532D">✓  VERIFIED_OFFICIAL_RECORD</text>
+
+      <rect x="226" y="0" width="276" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="238" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Tier 3 · Court of Last Resort (UKSC)</text>
+
+      <rect x="514" y="0" width="280" height="28" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="526" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">Registry: The National Archives (UK)</text>
+    </g>
+
+    <!-- Structured Legal Output -->
+    <text x="26" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#0F223D">Citation Confirmed: [2024] UKSC 12 — Supreme Court of the United Kingdom</text>
+
+    <text x="26" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">Summary from Official Judgment Text:</text>
+    <text x="26" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155">•  Retrieved directly from The National Archives Find Case Law API (no model-memory guesswork).</text>
+    <text x="26" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155">•  Includes panel composition, procedural posture from lower courts (High Court → Court of Appeal → UKSC),</text>
+    <text x="39" y="182" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#334155">and paragraph-numbered reasoning extracted cleanly from the official judgment.</text>
+
+    <!-- Official Source Link Bar -->
+    <rect x="26" y="198" width="1058" height="40" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="42" y="223" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F223D">Direct Official Source:</text>
+    <text x="196" y="223" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1D4ED8" text-decoration="underline">https://caselaw.nationalarchives.gov.uk/uksc/2024/12</text>
+    <text x="1068" y="223" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#157347">Official API Match</text>
+
+    <!-- Honest Trust Note -->
+    <text x="26" y="259" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Honest verification: JurisAtlas only marks VERIFIED_OFFICIAL_RECORD for official portal API matches (fallback web hits are labeled UNCONFIRMED_WEB_MATCH).</text>
+  </g>
+</svg>
