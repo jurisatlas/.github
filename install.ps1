@@ -1,5 +1,4 @@
-﻿﻿#!/usr/bin/env pwsh
-# JurisAtlas Interactive Country & AI Client Setup (Windows PowerShell — No Git Required)
+﻿# JurisAtlas Interactive Country & AI Client Setup (Windows PowerShell — No Git Required)
 # Inspect source before running: https://github.com/jurisatlas/.github/blob/main/install.ps1
 
 $ErrorActionPreference = "Stop"
