@@ -278,7 +278,7 @@ For lawyers and legal researchers who want the simplest zero-code experience, **
 
 ## For Developers & IT Teams
 
-JurisAtlas v2.0 consolidates all 43 jurisdictions into a single FastMCP 2.x multi-jurisdiction server (**[`jurisatlas/jurisatlas-mcp`](https://github.com/jurisatlas/jurisatlas-mcp)**) paired with the dedicated 24-module Turkish legal suite (**[`jurisatlas/tr-legal-mcp`](https://github.com/jurisatlas/tr-legal-mcp)**) and an atomic, auto-detecting setup utility (**[`jurisatlas/cli`](https://github.com/jurisatlas/cli)**), while maintaining all standalone `<cc>-legal-mcp` repositories.
+JurisAtlas v2.0.1 consolidates all 43 jurisdictions into a single FastMCP 2.x multi-jurisdiction server (**[`jurisatlas/jurisatlas-mcp`](https://github.com/jurisatlas/jurisatlas-mcp)**) paired with the dedicated 24-module Turkish legal suite (**[`jurisatlas/tr-legal-mcp`](https://github.com/jurisatlas/tr-legal-mcp)**) and an atomic, auto-detecting setup utility (**[`jurisatlas/cli`](https://github.com/jurisatlas/cli)**), while maintaining all standalone `<cc>-legal-mcp` repositories.
 
 ### Unified Multi-Jurisdiction Server (`jurisatlas-mcp`) & Türkiye Suite (`tr-legal-mcp`)
 
